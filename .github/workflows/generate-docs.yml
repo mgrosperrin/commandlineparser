@@ -10,7 +10,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Build documentation site
-        uses: wechooz/docfx-action@893328456efc0d2dc91a9ebfe9d533ca594598bc # v10.0.0
+        uses: wechooz/docfx-action@995cba37c1f92d9ebcb759378c7809e5483a6bd2 # v11.0.0
         with:
           args: docs/docfx.json
 
